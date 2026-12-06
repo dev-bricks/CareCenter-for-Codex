@@ -281,10 +281,10 @@ The following matrix compares CareCenter for Codex against alternative operation
 | **[companion-for-agy](https://github.com/ellmos-ai/companion-for-agy)** | ellmos-ai | Windows ConPTY bridge, pseudo-terminal daemon, and session supervisor | Shares process-isolation invariants and protects agent background executions |
 | **[lock-master](https://github.com/dev-bricks/lock-master)** | dev-bricks | Multi-agent concurrency control, lock caches, and file reservation | Enforces zero-collision file access across autonomous coding agents |
 | **[bach](https://github.com/ellmos-ai/bach)** | ellmos-ai | Brain Architecture Orchestrator and task decomposition runtime | Coordinates multi-agent workflows and high-level autonomous task distribution |
-| **[usmc](https://github.com/ellmos-ai/usmc)** | ellmos-ai | Unified System Mission Control and desktop operations dashboard | Aggregates health metrics, service statuses, and operational alerts across tools |
-| **[clutch](https://github.com/ellmos-ai/clutch)** | ellmos-ai | Tool hook manager, git hooks, and semantic execution dispatching | Manages developer environment hooks and pre-commit governance validation |
-| **[open-compute](https://github.com/ellmos-ai/open-compute)** | ellmos-ai | Autonomous computer-use agent and cross-platform OS task executor | Leverages clean process environments ensured by CareCenter's ghost reapers |
-| **[system-auditor](https://github.com/ellmos-ai/system-auditor)** | ellmos-ai | Multi-host diagnostic engine, environment drift and gap detector | Monitors host-wide registry state, disk hygiene, and process integrity |
+| **[usmc](https://github.com/open201miles/usmc)** | ellmos-ai | Unified System Mission Control and desktop operations dashboard | Aggregates health metrics, service statuses, and operational alerts across tools |
+| **[clutch](https://github.com/open201miles/clutch)** | ellmos-ai | Tool hook manager, git hooks, and semantic execution dispatching | Manages developer environment hooks and pre-commit governance validation |
+| **[open-compute](https://github.com/open201miles/open-compute)** | ellmos-ai | Autonomous computer-use agent and cross-platform OS task executor | Leverages clean process environments ensured by CareCenter's ghost reapers |
+| **[system-auditor](https://github.com/open201miles/system-auditor)** | ellmos-ai | Multi-host diagnostic engine, environment drift and gap detector | Monitors host-wide registry state, disk hygiene, and process integrity |
 | **[CloudLockFixer](https://github.com/file-bricks/CloudLockFixer)** | file-bricks | Cloud synchronization unlocker and conflict copy manager | Unlocks stuck cloud synchronization files without corrupting local data |
 | **[SoftwareCenter](https://github.com/file-bricks/SoftwareCenter)** | file-bricks | Central PySide6 software catalog and desktop application dashboard | Lists and manages desktop utilities including CareCenter and companion tools |
 | **[DokuZen](https://github.com/doc-bricks/DokuZen)** | doc-bricks | Document processing, OCR, automated redaction, and PDF cleanup | Complements local-first desktop workflows with zero-network document security |
@@ -293,8 +293,8 @@ The following matrix compares CareCenter for Codex against alternative operation
 
 These are independent sibling tools; CareCenter remains focused on maintaining the Codex desktop app.
 
-- [COMA](https://github.com/ellmos-ai/coma) is a local, file-based tool for agent job coordination, process startup, and status polling.
-- [agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack) is a manifest-based Git-fetch blueprint for local CLI-agent modules; follow each module's setup instructions.
+- [COMA](https://github.com/open201miles/coma) is a local, file-based tool for agent job coordination, process startup, and status polling.
+- [agent-ops-stack](https://github.com/open201miles/agent-ops-stack) is a manifest-based Git-fetch blueprint for local CLI-agent modules; follow each module's setup instructions.
 
 <a id="sec-08"></a><a id="features"></a><a id="funktionen"></a>
 ## Features

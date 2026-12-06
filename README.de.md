@@ -281,10 +281,10 @@ Die folgende Matrix vergleicht CareCenter for Codex mit alternativen Betriebsans
 | **[companion-for-agy](https://github.com/ellmos-ai/companion-for-agy)** | ellmos-ai | Windows ConPTY-Bridge, Pseudoterminal-Daemon und Sitzungsüberwachung | Teilt Prozessisolations-Invarianten und schützt Agenten-Hintergrundläufe |
 | **[lock-master](https://github.com/dev-bricks/lock-master)** | dev-bricks | Multi-Agenten-Sperrmechanismen, Lock-Caches und Dateireservierung | Garantiert kollisionsfreien Dateizugriff über parallele autonome Agenten |
 | **[bach](https://github.com/ellmos-ai/bach)** | ellmos-ai | Brain Architecture Orchestrator und Aufgaben-Dekompositions-Engine | Koordiniert komplexe Multi-Agenten-Workflows und Flottenaufgaben |
-| **[usmc](https://github.com/ellmos-ai/usmc)** | ellmos-ai | Unified System Mission Control und Leitstellen-Dashboard | Aggregiert Systemzustände, Betriebsmetriken und Warnungen |
-| **[clutch](https://github.com/ellmos-ai/clutch)** | ellmos-ai | Tool-Hook-Manager, Git-Hooks und semantische Ausführungskontrolle | Verwaltet Entwickler-Hooks und Pre-Commit-Governance-Prüfungen |
-| **[open-compute](https://github.com/ellmos-ai/open-compute)** | ellmos-ai | Autonomer Computer-Use-Agent und plattformübergreifender OS-Executor | Baut auf sauberen Prozessumgebungen auf, die CareCenter sicherstellt |
-| **[system-auditor](https://github.com/ellmos-ai/system-auditor)** | ellmos-ai | Multi-Host Diagnose-Engine und Host-Zustands-Prüfer | Überwacht systemweite Umgebungen, Dateihygiene und Prozessgesundheit |
+| **[usmc](https://github.com/open201miles/usmc)** | ellmos-ai | Unified System Mission Control und Leitstellen-Dashboard | Aggregiert Systemzustände, Betriebsmetriken und Warnungen |
+| **[clutch](https://github.com/open201miles/clutch)** | ellmos-ai | Tool-Hook-Manager, Git-Hooks und semantische Ausführungskontrolle | Verwaltet Entwickler-Hooks und Pre-Commit-Governance-Prüfungen |
+| **[open-compute](https://github.com/open201miles/open-compute)** | ellmos-ai | Autonomer Computer-Use-Agent und plattformübergreifender OS-Executor | Baut auf sauberen Prozessumgebungen auf, die CareCenter sicherstellt |
+| **[system-auditor](https://github.com/open201miles/system-auditor)** | ellmos-ai | Multi-Host Diagnose-Engine und Host-Zustands-Prüfer | Überwacht systemweite Umgebungen, Dateihygiene und Prozessgesundheit |
 | **[CloudLockFixer](https://github.com/file-bricks/CloudLockFixer)** | file-bricks | Cloud-Sync-Entsperrer und Konfliktkopien-Manager | Löst blockierte Cloud-Synchronisationen ohne Datenverlust |
 | **[SoftwareCenter](https://github.com/file-bricks/SoftwareCenter)** | file-bricks | Zentraler PySide6-Softwarekatalog und Desktop-Verwaltung | Führt und startet Desktop-Tools inklusive CareCenter und Safe Start |
 | **[DokuZen](https://github.com/doc-bricks/DokuZen)** | doc-bricks | Dokumentenverarbeitung, OCR, automatische Schwärzung und PDF-Hygiene | Ergänzt lokale Workflows um netzwerkfreie, datensparsame Dokumentensicherheit |
@@ -293,8 +293,8 @@ Die folgende Matrix vergleicht CareCenter for Codex mit alternativen Betriebsans
 
 Dies sind eigenständige Werkzeuge; CareCenter bleibt für die Wartung der Codex-Desktop-App zuständig.
 
-- [COMA](https://github.com/ellmos-ai/coma) unterstützt lokale, dateibasierte Koordination von Agentenjobs, Prozessstart und Statusabfrage.
-- [agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack) ist eine manifestbasierte Git-Fetch-Vorlage für lokale CLI-Agentenmodule; die Einrichtung steht in den Anweisungen des jeweiligen Moduls.
+- [COMA](https://github.com/open201miles/coma) unterstützt lokale, dateibasierte Koordination von Agentenjobs, Prozessstart und Statusabfrage.
+- [agent-ops-stack](https://github.com/open201miles/agent-ops-stack) ist eine manifestbasierte Git-Fetch-Vorlage für lokale CLI-Agentenmodule; die Einrichtung steht in den Anweisungen des jeweiligen Moduls.
 
 <a id="sec-08"></a><a id="features"></a><a id="funktionen"></a>
 ## Funktionen

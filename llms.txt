@@ -105,5 +105,5 @@ Public documentation:
 - SECURITY.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md: community health files
 
 Related tools:
-- [COMA](https://github.com/ellmos-ai/coma): Independent local file-based agent job coordination, process startup, and status polling.
-- [agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack): Manifest-based Git-fetch blueprint for local CLI-agent modules; each module has its own setup instructions.
+- [COMA](https://github.com/open201miles/coma): Independent local file-based agent job coordination, process startup, and status polling.
+- [agent-ops-stack](https://github.com/open201miles/agent-ops-stack): Manifest-based Git-fetch blueprint for local CLI-agent modules; each module has its own setup instructions.

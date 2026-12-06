@@ -280,10 +280,10 @@ La siguiente matriz compara CareCenter for Codex con otros enfoques operativos e
 | **[companion-for-agy](https://github.com/ellmos-ai/companion-for-agy)** | ellmos-ai | Puente ConPTY de Windows, demonio pseudoterminal y supervisión de sesiones | Comparte invariantes de aislamiento y protege tareas en segundo plano de agentes |
 | **[lock-master](https://github.com/dev-bricks/lock-master)** | dev-bricks | Mecanismos de bloqueo multiagente, cachés de bloqueo y reserva de archivos | Garantiza acceso sin colisiones entre agentes autónomos concurrentes |
 | **[bach](https://github.com/ellmos-ai/bach)** | ellmos-ai | Orquestador de arquitectura mental y motor de descomposición de tareas | Coordina flujos de trabajo multiagente complejos y tareas de flotas |
-| **[usmc](https://github.com/ellmos-ai/usmc)** | ellmos-ai | Mando y control unificado de misiones y panel de operaciones | Agrega estados de sistema, métricas operativas y alertas |
-| **[clutch](https://github.com/ellmos-ai/clutch)** | ellmos-ai | Gestor de hooks de herramientas, hooks de Git y control semántico de ejecución| Administra hooks de desarrollo y verificaciones de gobernanza pre-commit |
-| **[open-compute](https://github.com/ellmos-ai/open-compute)** | ellmos-ai | Agente autónomo de uso de computadora y ejecutor multiplataforma de SO | Se apoya en entornos de procesos limpios asegurados por CareCenter |
-| **[system-auditor](https://github.com/ellmos-ai/system-auditor)** | ellmos-ai | Motor de diagnóstico multihost y comprobador de estado de hosts | Monitorea entornos globales del sistema, higiene de archivos y procesos |
+| **[usmc](https://github.com/open201miles/usmc)** | ellmos-ai | Mando y control unificado de misiones y panel de operaciones | Agrega estados de sistema, métricas operativas y alertas |
+| **[clutch](https://github.com/open201miles/clutch)** | ellmos-ai | Gestor de hooks de herramientas, hooks de Git y control semántico de ejecución| Administra hooks de desarrollo y verificaciones de gobernanza pre-commit |
+| **[open-compute](https://github.com/open201miles/open-compute)** | ellmos-ai | Agente autónomo de uso de computadora y ejecutor multiplataforma de SO | Se apoya en entornos de procesos limpios asegurados por CareCenter |
+| **[system-auditor](https://github.com/open201miles/system-auditor)** | ellmos-ai | Motor de diagnóstico multihost y comprobador de estado de hosts | Monitorea entornos globales del sistema, higiene de archivos y procesos |
 | **[CloudLockFixer](https://github.com/file-bricks/CloudLockFixer)** | file-bricks | Desbloqueador de sincronización en la nube y gestor de copias en conflicto | Resuelve bloqueos de sincronización en la nube sin pérdida de datos |
 | **[SoftwareCenter](https://github.com/file-bricks/SoftwareCenter)** | file-bricks | Catálogo central de software PySide6 y administración de escritorio | Organiza e inicia utilidades de escritorio, incluyendo CareCenter y Safe Start |
 | **[DokuZen](https://github.com/doc-bricks/DokuZen)** | doc-bricks | Procesamiento documental, OCR, redacción automática e higiene de PDFs | Complementa flujos locales con seguridad documental sobria y sin red |
@@ -292,8 +292,8 @@ La siguiente matriz compara CareCenter for Codex con otros enfoques operativos e
 
 Estas son utilidades independientes; CareCenter permanece enfocado en el mantenimiento de la aplicación de escritorio de Codex.
 
-- [COMA](https://github.com/ellmos-ai/coma) permite coordinar tareas de agentes mediante archivos locales, inicio de procesos y consulta de estado.
-- [agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack) es una plantilla de obtención basada en manifiestos Git para módulos CLI locales de agentes; su configuración se describe en las instrucciones de cada módulo.
+- [COMA](https://github.com/open201miles/coma) permite coordinar tareas de agentes mediante archivos locales, inicio de procesos y consulta de estado.
+- [agent-ops-stack](https://github.com/open201miles/agent-ops-stack) es una plantilla de obtención basada en manifiestos Git para módulos CLI locales de agentes; su configuración se describe en las instrucciones de cada módulo.
 
 <a id="sec-08"></a><a id="features"></a><a id="funktionen"></a><a id="caracteristicas"></a>
 ## Características
