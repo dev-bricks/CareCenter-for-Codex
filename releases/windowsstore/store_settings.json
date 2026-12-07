@@ -21,8 +21,8 @@
     "ja-JP",
     "ru-RU"
   ],
-  "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-  "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+  "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+  "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
   "store_assets_dir": "store_assets",
   "manifest_template": "store_package/CareCenter for Codex/AppxManifest.xml",
   "keywords_de": [

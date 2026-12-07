@@ -18,7 +18,7 @@ Windows-Store-Release (Target `windows_store`) vollständig auditiert, gehärtet
   - Altersfreigabe: `3+` (IARC)
   - Sprachen: `["de-DE", "en-US", "es-ES", "zh-CN", "ja-JP", "ru-RU"]` (Tier-2 6-Sprachen-Parität)
   - Execution Alias: `carecenter.exe`
-  - URLs: `https://dev-bricks.github.io/CareCenter-for-Codex/privacy` und `/support`
+  - URLs: `https://13upto200.github.io/CareCenter-for-Codex/privacy` und `/support`
 - **Desktop-Bridge `AppxManifest.xml`:**
   - Standorte: Root und `store_package/CareCenter for Codex/AppxManifest.xml`
   - Properties Logo: Auf kanonische 50x50 Kachel `<Logo>icons\StoreLogo.png</Logo>` gehärtet

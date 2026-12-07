@@ -38,7 +38,7 @@ telemetry and is not part of normal runtime.
 
 Support and privacy contact paths are documented in `SUPPORT.md` and published
 through the project's GitHub repository and the planned GitHub Pages path
-`https://dev-bricks.github.io/CareCenter-for-Codex/privacy`.
+`https://13upto200.github.io/CareCenter-for-Codex/privacy`.
 
 ---
 
@@ -80,4 +80,4 @@ Telemetrie und gehört nicht zur normalen Laufzeit.
 
 Support- und Datenschutzkontakte sind in `SUPPORT.md` dokumentiert und über das
 GitHub-Repository des Projekts sowie den geplanten GitHub-Pages-Pfad
-`https://dev-bricks.github.io/CareCenter-for-Codex/privacy` veröffentlicht.
+`https://13upto200.github.io/CareCenter-for-Codex/privacy` veröffentlicht.

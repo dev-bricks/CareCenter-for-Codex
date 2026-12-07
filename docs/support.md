@@ -7,9 +7,9 @@ Canonical source: [SUPPORT.md](../SUPPORT.md)
 ### Public support path
 
 - Project repository:
-  [dev-bricks/CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex)
+  [13upto200/CareCenter-for-Codex](https://github.com/13upto200/CareCenter-for-Codex)
 - Issues:
-  [github.com/dev-bricks/CareCenter-for-Codex/issues](https://github.com/dev-bricks/CareCenter-for-Codex/issues)
+  [github.com/13upto200/CareCenter-for-Codex/issues](https://github.com/13upto200/CareCenter-for-Codex/issues)
 - Privacy page:
   [Privacy](./privacy.md)
 
@@ -33,9 +33,9 @@ not part of normal runtime and is not telemetry.
 ### Öffentlicher Supportpfad
 
 - Projekt-Repository:
-  [dev-bricks/CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex)
+  [13upto200/CareCenter-for-Codex](https://github.com/13upto200/CareCenter-for-Codex)
 - Issues:
-  [github.com/dev-bricks/CareCenter-for-Codex/issues](https://github.com/dev-bricks/CareCenter-for-Codex/issues)
+  [github.com/13upto200/CareCenter-for-Codex/issues](https://github.com/13upto200/CareCenter-for-Codex/issues)
 - Datenschutz-Seite:
   [Privacy](./privacy.md)
 

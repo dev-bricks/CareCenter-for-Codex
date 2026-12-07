@@ -9,7 +9,7 @@ starts, cleans up inactive leftover desktop processes, checks Microsoft Store
 package state, and maintains the local Codex SQLite log database without
 telemetry or cloud uploads.
 
-Canonical repository: https://github.com/dev-bricks/CareCenter-for-Codex
+Canonical repository: https://github.com/13upto200/CareCenter-for-Codex
 Default branch: main
 Package name: carecenter-for-codex
 Python package: codex_logdatenbank_wartung

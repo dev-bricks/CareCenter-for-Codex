@@ -33,5 +33,5 @@ Developer Tools
 
 ## Urheberrecht & Entwickler
 © 2026 Lukas Geiger. Open Source unter der MIT-Lizenz.
-Support: https://dev-bricks.github.io/CareCenter-for-Codex/support
-Datenschutz: https://dev-bricks.github.io/CareCenter-for-Codex/privacy
+Support: https://13upto200.github.io/CareCenter-for-Codex/support
+Datenschutz: https://13upto200.github.io/CareCenter-for-Codex/privacy

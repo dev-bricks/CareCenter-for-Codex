@@ -9,7 +9,7 @@ import shutil
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-REPOSITORY_BLOB_URL = "https://github.com/dev-bricks/CareCenter-for-Codex/blob/main"
+REPOSITORY_BLOB_URL = "https://github.com/13upto200/CareCenter-for-Codex/blob/main"
 OUTPUT_MARKER = ".carecenter-pages-build"
 LINK_PATTERN = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 BOLD_PATTERN = re.compile(r"\*\*([^*]+)\*\*")
