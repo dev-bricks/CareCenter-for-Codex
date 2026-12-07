@@ -104,8 +104,8 @@ def test_validate_store_materials_reports_ok_for_complete_materials(tmp_path: Pa
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
 
@@ -130,8 +130,8 @@ def test_validate_store_materials_rejects_missing_manifest_asset(tmp_path: Path)
         "capabilities": "runFullTrust",
         "category": "Developer Tools",
         "age_rating": "3+",
-        "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-        "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+        "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+        "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
     }
     _write_store_files(tmp_path, payload)
     (tmp_path / "store_assets" / "Square44x44Logo.png").unlink()
@@ -157,8 +157,8 @@ def test_validate_store_materials_rejects_manifest_identity_mismatch(tmp_path: P
         "capabilities": "runFullTrust",
         "category": "Developer Tools",
         "age_rating": "3+",
-        "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-        "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+        "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+        "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
     }
     _write_store_files(tmp_path, payload)
     manifest_path = tmp_path / "AppxManifest.xml"
@@ -188,8 +188,8 @@ def test_validate_store_materials_rejects_root_relative_manifest_asset(tmp_path:
         "capabilities": "runFullTrust",
         "category": "Developer Tools",
         "age_rating": "3+",
-        "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-        "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+        "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+        "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
     }
     _write_store_files(tmp_path, payload)
     manifest_path = tmp_path / "AppxManifest.xml"
@@ -222,8 +222,8 @@ def test_validate_store_materials_requires_ignorable_rescap_namespace(tmp_path: 
         "capabilities": "runFullTrust",
         "category": "Developer Tools",
         "age_rating": "3+",
-        "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-        "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+        "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+        "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
     }
     _write_store_files(tmp_path, payload)
     manifest_path = tmp_path / "AppxManifest.xml"
@@ -278,8 +278,8 @@ def test_validate_store_materials_checks_live_pages_on_request(
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
 
@@ -292,8 +292,8 @@ def test_validate_store_materials_checks_live_pages_on_request(
     live_check = next(check for check in report.checks if check.name == "Store-Webseiten-Live")
     assert live_check.status == "ok"
     assert requested_urls == [
-        "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-        "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+        "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+        "https://13upto200.github.io/CareCenter-for-Codex/support",
     ]
 
 
@@ -332,8 +332,8 @@ def test_validate_store_materials_warns_when_live_page_is_missing(
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
 
@@ -370,8 +370,8 @@ def test_validate_store_materials_auto_detects_built_exe_from_build_script(tmp_p
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
 
@@ -401,8 +401,8 @@ def test_validate_store_materials_accepts_build_directory_for_exe_path(tmp_path:
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
 
@@ -428,8 +428,8 @@ def test_validate_store_materials_fails_without_runfulltrust(tmp_path: Path) -> 
             "capabilities": "internetClient",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
 
@@ -478,8 +478,8 @@ def test_validate_store_materials_warns_without_published_store_docs(tmp_path: P
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
     (tmp_path / "docs" / "support.md").unlink()
@@ -504,8 +504,8 @@ def test_validate_store_materials_warns_without_pages_workflow(tmp_path: Path) -
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
     (tmp_path / ".github" / "workflows" / "pages.yml").unlink()
@@ -533,8 +533,8 @@ def test_validate_store_materials_warns_when_pages_builder_fails(tmp_path: Path)
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
     (tmp_path / "scripts" / "build_store_pages.py").write_text(
@@ -577,8 +577,8 @@ def test_validate_store_materials_warns_for_placeholder_publisher_dn(tmp_path: P
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
 
@@ -604,8 +604,8 @@ def test_validate_store_materials_warns_for_version_mismatch(tmp_path: Path) -> 
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
     # Force __init__.py to have app version 0.8.0 while store_package has 0.9.0.0
@@ -633,8 +633,8 @@ def test_validate_store_materials_checks_msix_sdk_on_request(tmp_path: Path) -> 
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
 
@@ -669,8 +669,8 @@ def test_discover_build_dist_dir_expands_local_set_variables(tmp_path: Path) -> 
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
 
@@ -694,8 +694,8 @@ def test_generate_appx_manifest_creates_valid_xml(tmp_path: Path) -> None:
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
     manifest_path = store_release.generate_appx_manifest(project_root=tmp_path)
@@ -725,8 +725,8 @@ def test_validate_store_materials_warns_missing_appx_manifest(tmp_path: Path) ->
             "capabilities": "runFullTrust",
             "category": "Developer Tools",
             "age_rating": "3+",
-            "privacy_url": "https://dev-bricks.github.io/CareCenter-for-Codex/privacy",
-            "support_url": "https://dev-bricks.github.io/CareCenter-for-Codex/support",
+            "privacy_url": "https://13upto200.github.io/CareCenter-for-Codex/privacy",
+            "support_url": "https://13upto200.github.io/CareCenter-for-Codex/support",
         },
     )
     (tmp_path / "AppxManifest.xml").unlink()

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/dev-bricks/CareCenter-for-Codex/blob/main/docs/contracts/carecenter-health-exchange-v1.schema.json",
+  "$id": "https://github.com/13upto200/CareCenter-for-Codex/blob/main/docs/contracts/carecenter-health-exchange-v1.schema.json",
   "title": "CareCenter Health Exchange v1",
   "description": "Privacy-minimized, read-only health snapshot from CareCenter to BACH/OCEAN.",
   "type": "object",

@@ -72,7 +72,7 @@ def test_security_policy_structure() -> None:
     assert "0.8.x" in content
     assert "security@open-bricks.org" in content
     assert "support@lukasgeiger.com" in content
-    assert "github.com/dev-bricks/CareCenter-for-Codex/security/advisories" in content
+    assert "github.com/13upto200/CareCenter-for-Codex/security/advisories" in content
 
 
 def test_llms_txt_and_docs_sync() -> None:
@@ -82,7 +82,7 @@ def test_llms_txt_and_docs_sync() -> None:
 
     content = llms_path.read_text(encoding="utf-8")
     assert ("Last-checked: 2026-10-30" in content or "Last-checked: 2026-10-08" in content or "Last-checked: 2026-09-29" in content or "Last-checked: 2026-09-21" in content)
-    assert "https://github.com/dev-bricks/CareCenter-for-Codex" in content
+    assert "https://github.com/13upto200/CareCenter-for-Codex" in content
     assert "carecenter-for-codex" in content
 
 
@@ -556,7 +556,7 @@ def test_pep621_license_files_and_pytest_norecursedirs() -> None:
         'license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES.md"]' in content
         or 'license-files = ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES.md", "THIRD_PARTY_LICENSES.txt"]' in content
     )
-    assert 'Notice = "https://github.com/dev-bricks/CareCenter-for-Codex/blob/main/NOTICE"' in content
+    assert 'Notice = "https://github.com/13upto200/CareCenter-for-Codex/blob/main/NOTICE"' in content
     assert "rfc3339-validator>=0.1.4" in content
     assert "isoduration>=20.11.0" in content
     assert "norecursedirs =" in content
@@ -754,7 +754,7 @@ def test_pep621_extended_companion_urls_and_addopts() -> None:
     assert pyproject_path.is_file()
 
     content = pyproject_path.read_text(encoding="utf-8")
-    assert 'Contributing = "https://github.com/dev-bricks/CareCenter-for-Codex/blob/main/CONTRIBUTING.md"' in content
+    assert 'Contributing = "https://github.com/13upto200/CareCenter-for-Codex/blob/main/CONTRIBUTING.md"' in content
     assert '"Third-Party Licenses (Text)" = ' in content
     assert '"Plain-Text License" = ' in content
     assert '"Level 1 SBOM" = ' in content

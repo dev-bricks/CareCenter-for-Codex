@@ -135,7 +135,7 @@ def test_security_policy_bilingual_and_contacts() -> None:
     assert "security@open-bricks.org" in content
     assert "security@dev-bricks.org" in content
     assert "support@lukasgeiger.com" in content
-    assert "https://github.com/dev-bricks/CareCenter-for-Codex/security/advisories" in content
+    assert "https://github.com/13upto200/CareCenter-for-Codex/security/advisories" in content
 
 
 def test_repo_hygiene_and_gitignore_rules() -> None:

@@ -4,11 +4,11 @@
 
 > Inoffizielles lokales Windows-Tray- und CLI-Werkzeug, das die OpenAI-Codex-Desktop-App gesund hält — repariert fehlgeschlagene Starts, entfernt hängende Reste und wartet die SQLite-Logdatenbank sicher. Vollständig offline, keine Telemetrie.
 
-[![CareCenter Tests](https://github.com/dev-bricks/CareCenter-for-Codex/actions/workflows/tests.yml/badge.svg)](https://github.com/dev-bricks/CareCenter-for-Codex/actions/workflows/tests.yml)
-[![Pytest Status](https://img.shields.io/badge/Tests-513%20bestanden-brightgreen.svg)](https://github.com/dev-bricks/CareCenter-for-Codex)
-[![Version](https://img.shields.io/badge/Version-0.8.0-blue.svg)](https://github.com/dev-bricks/CareCenter-for-Codex/releases)
+[![CareCenter Tests](https://github.com/13upto200/CareCenter-for-Codex/actions/workflows/tests.yml/badge.svg)](https://github.com/13upto200/CareCenter-for-Codex/actions/workflows/tests.yml)
+[![Pytest Status](https://img.shields.io/badge/Tests-513%20bestanden-brightgreen.svg)](https://github.com/13upto200/CareCenter-for-Codex)
+[![Version](https://img.shields.io/badge/Version-0.8.0-blue.svg)](https://github.com/13upto200/CareCenter-for-Codex/releases)
 [![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-blue.svg)](https://www.python.org/)
-[![Plattform](https://img.shields.io/badge/Plattform-Windows%2010%20%7C%2011-lightgrey.svg)](https://github.com/dev-bricks/CareCenter-for-Codex)
+[![Plattform](https://img.shields.io/badge/Plattform-Windows%2010%20%7C%2011-lightgrey.svg)](https://github.com/13upto200/CareCenter-for-Codex)
 [![Lokal-Erstmals](https://img.shields.io/badge/100%25%20Lokal--Erstmals-Zero--Egress-success.svg)](SECURITY.md)
 [![Sicherheits-Richtlinie](https://img.shields.io/badge/Sicherheit-Richtlinie%20%7C%20Non--Elevation-informational.svg)](SECURITY.md)
 [![Sicherheits-SLA](https://img.shields.io/badge/Sicherheits--SLA-48h%20Antwort%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
@@ -478,8 +478,8 @@ Das Projekt enthält die Grundlage für den Windows Store:
 
 Öffentliche Store-Seiten:
 
-- Datenschutz: `https://dev-bricks.github.io/CareCenter-for-Codex/privacy`
-- Support: `https://dev-bricks.github.io/CareCenter-for-Codex/support`
+- Datenschutz: `https://13upto200.github.io/CareCenter-for-Codex/privacy`
+- Support: `https://13upto200.github.io/CareCenter-for-Codex/support`
 
 Validieren mit:
 

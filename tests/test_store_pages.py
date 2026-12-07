@@ -43,8 +43,8 @@ def test_build_store_pages_rewrites_internal_markdown_links(tmp_path: Path) -> N
     assert "../privacy/" in support
     assert "./support.md" not in privacy
     assert "./privacy.md" not in support
-    assert "https://github.com/dev-bricks/CareCenter-for-Codex/blob/main/PRIVACY_POLICY.md" in privacy
-    assert "https://github.com/dev-bricks/CareCenter-for-Codex/blob/main/SUPPORT.md" in support
+    assert "https://github.com/13upto200/CareCenter-for-Codex/blob/main/PRIVACY_POLICY.md" in privacy
+    assert "https://github.com/13upto200/CareCenter-for-Codex/blob/main/SUPPORT.md" in support
 
 
 def test_build_store_pages_preserves_german_text_and_privacy_claim(tmp_path: Path) -> None:
